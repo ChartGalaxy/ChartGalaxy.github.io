@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-25T02:51:19.827Z",
+  "fetchedAt": "2026-12-25T17:27:07.918Z",
   "source": "Hugging Face public API",
   "repositories": [
     {
       "id": "ChartGalaxy/ChartGalaxy",
-      "downloads": 16020,
-      "downloadsAllTime": 264288
+      "downloads": 16261,
+      "downloadsAllTime": 264845
     },
     {
       "id": "ChartGalaxyPP/ChartGalaxyPlusPlus",
-      "downloads": 6827,
-      "downloadsAllTime": 15589
+      "downloads": 7135,
+      "downloadsAllTime": 15913
     },
     {
       "id": "dad887/DAD",
-      "downloads": 3976,
-      "downloadsAllTime": 60839
+      "downloads": 3959,
+      "downloadsAllTime": 60847
     },
     {
       "id": "InfoDet/InfoDet",
-      "downloads": 1467,
-      "downloadsAllTime": 21398
+      "downloads": 1427,
+      "downloadsAllTime": 21423
     },
     {
       "id": "Jietson/InfoChartQA",
-      "downloads": 2586,
-      "downloadsAllTime": 21175
+      "downloads": 2563,
+      "downloadsAllTime": 21264
     }
   ]
 }
